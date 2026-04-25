@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Multi Step Quiz</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="quiz-container">
+    <h1>Quiz Application</h1>
+
+    <!-- Step Controls (Hidden) -->
+    <input type="radio" name="step" id="step1" checked>
+    <input type="radio" name="step" id="step2">
+    <input type="radio" name="step" id="step3">
+    <input type="radio" name="step" id="step4">
+    <input type="radio" name="step" id="step5">
+    <input type="radio" name="step" id="result">
+
+    <form>
+
+        <!-- Question 1 -->
+        <div class="step step1">
+            <h3>1. Which language is used for web structure?</h3>
+            <label><input type="radio" name="q1" required> CSS</label>
+            <label><input type="radio" name="q1"> HTML</label>
+            <label><input type="radio" name="q1"> Python</label>
+            <label><input type="radio" name="q1"> Java</label>
+
+            <label for="step2" class="next-btn">Next</label>
+        </div>
+
+        <!-- Question 2 -->
+        <div class="step step2">
+            <h3>2. Which is used for styling web pages?</h3>
+            <label><input type="radio" name="q2" required> C++</label>
+            <label><input type="radio" name="q2"> CSS</label>
+            <label><input type="radio" name="q2"> SQL</label>
+            <label><input type="radio" name="q2"> Node.js</label>
+
+            <div class="nav">
+                <label for="step1" class="prev-btn">Previous</label>
+                <label for="step3" class="next-btn">Next</label>
+            </div>
+        </div>
+
+        <!-- Question 3 -->
+        <div class="step step3">
+            <h3>3. Which keyword declares a variable in JavaScript?</h3>
+            <label><input type="radio" name="q3" required> define</label>
+            <label><input type="radio" name="q3"> int</label>
+            <label><input type="radio" name="q3"> var</label>
+            <label><input type="radio" name="q3"> function</label>
+
+            <div class="nav">
+                <label for="step2" class="prev-btn">Previous</label>
+                <label for="step4" class="next-btn">Next</label>
+            </div>
+        </div>
+
+        <!-- Question 4 -->
+        <div class="step step4">
+            <h3>4. Which company developed JavaScript?</h3>
+            <label><input type="radio" name="q4" required> Microsoft</label>
+            <label><input type="radio" name="q4"> Google</label>
+            <label><input type="radio" name="q4"> Netscape</label>
+            <label><input type="radio" name="q4"> Apple</label>
+
+            <div class="nav">
+                <label for="step3" class="prev-btn">Previous</label>
+                <label for="step5" class="next-btn">Next</label>
+            </div>
+        </div>
+
+        <!-- Question 5 -->
+        <div class="step step5">
+            <h3>5. Which HTML tag creates a hyperlink?</h3>
+            <label><input type="radio" name="q5" required> &lt;link&gt;</label>
+            <label><input type="radio" name="q5"> &lt;a&gt;</label>
+            <label><input type="radio" name="q5"> &lt;href&gt;</label>
+            <label><input type="radio" name="q5"> &lt;url&gt;</label>
+
+            <div class="nav">
+                <label for="step4" class="prev-btn">Previous</label>
+                <label for="result" class="next-btn">Finish</label>
+            </div>
+        </div>
+
+        <!-- Result Screen -->
+        <div class="step result">
+            <h2>Quiz Submitted 🎉</h2>
+            <label for="step1" class="next-btn">Restart</label>
+        </div>
+
+    </form>
+</div>
+
+</body>
+</html>
